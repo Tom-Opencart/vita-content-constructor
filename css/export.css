@@ -1539,30 +1539,31 @@ a.vcc-contact__value:hover { color: var(--mp-primary, #8C9D93); text-decoration:
 	padding: 24px;
 	position: relative;
 }
-/* Тело окна изолировано от стилей темы для голых pre/code:
-   конкретные селекторы с !important бьют любые правила витрины. */
+/* Тело окна изолировано от стилей темы для голых pre/code: (0,1,1) выше
+   базовых правил Bootstrap code/pre (0,0,1)–(0,0,2), своих правил pre/code
+   у витрины нет — флаг важности здесь не нужен. */
 .vcc-codewin__body pre {
-	background: transparent !important;
-	border: 0 !important;
-	box-shadow: none !important;
-	color: inherit !important;
-	margin: 0 !important;
-	padding: 0 !important;
+	background: transparent;
+	border: 0;
+	box-shadow: none;
+	color: inherit;
+	margin: 0;
+	padding: 0;
 }
 .vcc-codewin__body code {
-	background: transparent !important;
-	border: 0 !important;
-	box-shadow: none !important;
-	color: inherit !important;
-	display: block !important;
-	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace !important;
-	font-size: 14px !important;
-	line-height: 1.7 !important;
-	padding: 0 !important;
-	white-space: pre-wrap !important;
+	background: transparent;
+	border: 0;
+	box-shadow: none;
+	color: inherit;
+	display: block;
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+	font-size: 14px;
+	line-height: 1.7;
+	padding: 0;
+	white-space: pre-wrap;
 }
 .vcc-codewin__body code::before,
-.vcc-codewin__body code::after { content: none !important; }
+.vcc-codewin__body code::after { content: none; }
 .vcc-codewin__body pre code span { color: inherit; }
 .vcc-codewin__body .vcc-tok-comment { color: var(--mp-text-light, #94A3B8); opacity: 0.8; }
 .vcc-codewin__body .vcc-tok-keyword { color: var(--mp-star-color, #f59e0b); }
