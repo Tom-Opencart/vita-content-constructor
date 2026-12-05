@@ -177,7 +177,7 @@ catalog/view/theme/vita/stylesheet/vita-content-constructor.css.
 	background: color-mix(in srgb, var(--vcc-notice-accent) 8%, var(--mp-bg-surface, #ffffff));
 	border: 1px solid var(--vcc-notice-line);
 	box-sizing: border-box;
-	color: var(--vcc-notice-accent);
+	color: color-mix(in srgb, var(--vcc-notice-accent) 78%, #000);
 	display: flex;
 	flex: 0 0 52px;
 	height: 52px;
@@ -421,7 +421,7 @@ catalog/view/theme/vita/stylesheet/vita-content-constructor.css.
 .vcc-update__tag {
 	background: var(--mp-bg-subtle, #f8fafc);
 	border: 1px solid var(--mp-border-color, #E2E8F0);
-	color: var(--mp-text-light, #94A3B8);
+	color: var(--mp-text-muted, #64748B);
 	display: inline-block;
 	font-size: 11px;
 	font-weight: 700;
@@ -566,7 +566,7 @@ catalog/view/theme/vita/stylesheet/vita-content-constructor.css.
 .vcc-section--tech .vcc-feature:hover { box-shadow: var(--vita-shadow-hard, 8px 8px 0 rgba(0, 0, 0, 0.12)); transform: translate(-3px, -3px); }
 .vcc-section--tech .vcc-feature .vcc-icon {
 	align-items: center;
-	background: var(--mp-primary, #8C9D93);
+	background: color-mix(in srgb, var(--mp-primary, #8C9D93) 78%, #000);
 	border: 1px solid var(--mp-border-color, #969696);
 	color: var(--mp-text-inverse, #ffffff);
 	display: flex;
@@ -1009,7 +1009,7 @@ catalog/view/theme/vita/stylesheet/vita-content-constructor.css.
 .vcc-steps--numbers .vcc-step__label { margin-bottom: 2px; }
 .vcc-steps--numbers .vcc-step__title { line-height: 48px; margin: -2px 0 2px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .vcc-steps--numbers .vcc-step:hover .vcc-step__num {
-	background: var(--mp-primary, #8C9D93);
+	background: color-mix(in srgb, var(--mp-primary, #8C9D93) 78%, #000);
 	color: var(--mp-text-inverse, #ffffff);
 }
 .vcc-step__label {
@@ -1110,7 +1110,7 @@ catalog/view/theme/vita/stylesheet/vita-content-constructor.css.
 	width: 100%;
 }
 .vcc-ba__label {
-	background: var(--mp-primary, #8C9D93);
+	background: color-mix(in srgb, var(--mp-primary, #8C9D93) 78%, #000);
 	border-radius: 0;
 	color: var(--mp-text-inverse, #ffffff);
 	font-size: 12px;
@@ -1282,7 +1282,7 @@ a.vcc-contact__value:hover { color: var(--mp-primary, #8C9D93); text-decoration:
 	box-shadow: 6px 6px 0 var(--mp-border-color, #E2E8F0);
 }
 .vcc-plan__flag {
-	background: var(--mp-primary, #8C9D93);
+	background: color-mix(in srgb, var(--mp-primary, #8C9D93) 78%, #000);
 	border-radius: 0;
 	color: var(--mp-text-inverse, #ffffff);
 	font-size: 11px;
